@@ -4,7 +4,246 @@
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00BFA6,100:1E90FF&height=230&section=header&text=Karim%20Erradi&fontSize=45&fontAlignY=35&animation=twinkling&fontColor=ffffff" alt="header" />
 </p>
 
-<div align="center">
+<div align="center"><img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00BFA6,50:1E90FF,100:7C3AED&height=250&section=header&text=Karim%20Erradi&fontSize=60&fontColor=ffffff&fontAlignY=36&animation=twinkling&desc=Software%20%E2%80%A2%20AI%20%E2%80%A2%20Data%20Engineering&descAlignY=58" alt=""/>
+
+<p align="center"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=900&color=00BFA6&center=true&vCenter=true&width=800&lines=%C3%89l%C3%A8ve+ing%C3%A9nieur+en+G%C3%A9nie+Informatique+%40+ENSAH;Scraping+%26+Data+Engineering+avec+Python;Recherche+visuelle+avec+DINOv2+%2B+FAISS;React+%7C+FastAPI+%7C+Django+%7C+Spring+Boot;Docker+%E2%80%A2+Nginx+%E2%80%A2+Linux+%E2%80%A2+OCI" alt="typing"/></p>
+
+<p align="center">
+<a href="https://www.linkedin.com/in/karim-erradi-49a474280"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="mailto:radikarim352@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+<a href="https://github.com/karim1609"><img src="https://img.shields.io/github/followers/karim1609?label=Suivre&style=for-the-badge&logo=github&color=181717" alt="Follow"/></a>
+<img src="https://komarev.com/ghpvc/?username=karim1609&label=Visites&color=00BFA6&style=for-the-badge" alt="views"/>
+</p>
+
+<p align="center"><b><a href="#apropos">👤 À propos</a> • <a href="#experience">💼 Expérience</a> • <a href="#stack">⚡ Stack</a> • <a href="#projets">🚀 Projets</a> • <a href="#stats">📊 Stats</a> • <a href="#contact">📬 Contact</a></b></p>
+
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:00BFA6,50:1E90FF,100:7C3AED&height=3" alt=""/>
+
+<a name="apropos"></a>
+## 👨‍💻 À propos
+
+
+<img align="right" width="280" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" alt="coding"/>
+
+```python
+class KarimErradi:
+    ecole     = "ENSAH - Al Hoceima"
+    filiere   = "Génie Informatique"
+    passions  = ["IA", "Data Engineering", "Linux", "Cybersécurité"]
+    langues   = {"Arabe": "maternelle", "Français": "très bon", "Anglais": "bon"}
+    objectif  = "Concevoir des solutions logicielles évolutives"
+```
+
+Je cherche un **stage** pour contribuer à des projets réels au sein d’une équipe ambitieuse.
+
+<br clear="right"/>
+
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:00BFA6,50:1E90FF,100:7C3AED&height=3" alt=""/>
+
+<a name="experience"></a>
+## 💼 Expérience
+
+
+<details open>
+<summary><h3>🛰️ Ailand — Stagiaire Développement Logiciel / Data Engineering (juillet – août 2026)</h3></summary>
+
+**SOLID**, plateforme de *Brand Monitoring* :
+
+- 🕷️ Scrapers Python (Playwright, BeautifulSoup) : Google Reviews, Trustpilot, G2, Capterra, Yelp, TripAdvisor, Amazon, Booking.com, App Store, Google Play, Hespress
+- ⚙️ APIs et services backend avec FastAPI
+- 🎯 Normalisation et fuzzy matching avec RapidFuzz
+- 🐳 Conteneurisation Docker, préparation du déploiement VPS, configuration Nginx
+
+</details>
+
+
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:00BFA6,50:1E90FF,100:7C3AED&height=3" alt=""/>
+
+<a name="stack"></a>
+## ⚡ Stack technique
+
+
+<details open>
+<summary><h3>🧠 Langages</h3></summary>
+
+<p align="center"><img src="https://skillicons.dev/icons?i=c,cpp,java,py,php,ts,js&perline=10" alt="c,cpp,java,py,php,ts,js"/></p>
+
+</details>
+
+
+<details open>
+<summary><h3>🌐 Web & Backend</h3></summary>
+
+<p align="center"><img src="https://skillicons.dev/icons?i=html,css,react,tailwind,bootstrap,laravel,fastapi,django,spring&perline=10" alt="html,css,react,tailwind,bootstrap,laravel,fastapi,django,spring"/></p>
+<p align="center"><img src="https://img.shields.io/badge/REST%20API-1E90FF?style=for-the-badge" alt="REST API"/> <img src="https://img.shields.io/badge/Microservices-1E90FF?style=for-the-badge" alt="Microservices"/> <img src="https://img.shields.io/badge/POO-1E90FF?style=for-the-badge" alt="POO"/> <img src="https://img.shields.io/badge/UML-1E90FF?style=for-the-badge" alt="UML"/> </p>
+
+</details>
+
+
+<details>
+<summary><h3>🤖 IA, Vision & Data</h3></summary>
+
+<p align="center"><img src="https://skillicons.dev/icons?i=py,opencv&perline=10" alt="py,opencv"/></p>
+<p align="center"><img src="https://img.shields.io/badge/DINOv2-7C3AED?style=for-the-badge" alt="DINOv2"/> <img src="https://img.shields.io/badge/Machine%20Learning-7C3AED?style=for-the-badge" alt="Machine Learning"/> <img src="https://img.shields.io/badge/Deep%20Learning-7C3AED?style=for-the-badge" alt="Deep Learning"/> <img src="https://img.shields.io/badge/Computer%20Vision-7C3AED?style=for-the-badge" alt="Computer Vision"/> <img src="https://img.shields.io/badge/NumPy-7C3AED?style=for-the-badge" alt="NumPy"/> <img src="https://img.shields.io/badge/Pandas-7C3AED?style=for-the-badge" alt="Pandas"/> <img src="https://img.shields.io/badge/Playwright-7C3AED?style=for-the-badge" alt="Playwright"/> <img src="https://img.shields.io/badge/BeautifulSoup-7C3AED?style=for-the-badge" alt="BeautifulSoup"/> <img src="https://img.shields.io/badge/RapidFuzz-7C3AED?style=for-the-badge" alt="RapidFuzz"/> </p>
+
+</details>
+
+
+<details>
+<summary><h3>🗄️ Bases de données</h3></summary>
+
+<p align="center"><img src="https://skillicons.dev/icons?i=postgres,mysql,sqlite,mongodb,redis&perline=10" alt="postgres,mysql,sqlite,mongodb,redis"/></p>
+<p align="center"><img src="https://img.shields.io/badge/Qdrant-00BFA6?style=for-the-badge" alt="Qdrant"/> <img src="https://img.shields.io/badge/Neo4j-00BFA6?style=for-the-badge" alt="Neo4j"/> <img src="https://img.shields.io/badge/FAISS-00BFA6?style=for-the-badge" alt="FAISS"/> </p>
+
+</details>
+
+
+<details>
+<summary><h3>☁️ DevOps, Cloud & Monitoring</h3></summary>
+
+<p align="center"><img src="https://skillicons.dev/icons?i=docker,nginx,linux,git,github,vscode,idea&perline=10" alt="docker,nginx,linux,git,github,vscode,idea"/></p>
+<p align="center"><img src="https://img.shields.io/badge/Docker%20Compose-F97316?style=for-the-badge" alt="Docker Compose"/> <img src="https://img.shields.io/badge/CI%2FCD-F97316?style=for-the-badge" alt="CI/CD"/> <img src="https://img.shields.io/badge/Oracle%20Cloud-F97316?style=for-the-badge" alt="Oracle Cloud"/> <img src="https://img.shields.io/badge/Zabbix-F97316?style=for-the-badge" alt="Zabbix"/> <img src="https://img.shields.io/badge/Datadog-F97316?style=for-the-badge" alt="Datadog"/> </p>
+
+</details>
+
+
+<details>
+<summary><h3>🔐 Réseaux & Cybersécurité</h3></summary>
+
+<p align="center"><img src="https://img.shields.io/badge/TCP%2FIP-DC2626?style=for-the-badge" alt="TCP/IP"/> <img src="https://img.shields.io/badge/Linux%20Admin-DC2626?style=for-the-badge" alt="Linux Admin"/> <img src="https://img.shields.io/badge/AES-DC2626?style=for-the-badge" alt="AES"/> <img src="https://img.shields.io/badge/OpenSSL-DC2626?style=for-the-badge" alt="OpenSSL"/> <img src="https://img.shields.io/badge/Cryptosystèmes-DC2626?style=for-the-badge" alt="Cryptosystèmes"/> <img src="https://img.shields.io/badge/Sécurité%20réseau-DC2626?style=for-the-badge" alt="Sécurité réseau"/> </p>
+
+</details>
+
+
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:00BFA6,50:1E90FF,100:7C3AED&height=3" alt=""/>
+
+<a name="projets"></a>
+## 🚀 Projets
+
+
+> 👆 Cliquez sur un projet pour le découvrir.
+
+
+<details>
+<summary><h3>🧲 SmartRecruit — recrutement intelligent</h3></summary>
+
+`React · FastAPI · Qdrant · MongoDB · Redis · Neo4j · Docker Compose`
+
+- Recherche sémantique pour associer candidats et offres
+- Authentification JWT avec rôles candidat et recruteur
+- Cache Redis et exploration de Neo4j
+
+</details>
+
+
+<details>
+<summary><h3>🔎 CBIR E-Commerce — recherche visuelle</h3></summary>
+
+`DINOv2 · FAISS · OpenCV · Django REST · React · PostgreSQL`
+
+- Trouver des produits à partir d’une image
+- Embeddings DINOv2 et recherche de similarité FAISS
+- Application conteneurisée avec Docker Compose
+
+</details>
+
+
+<details>
+<summary><h3>🦈 Clone de Wireshark — analyseur de paquets</h3></summary>
+
+`C++17 · Qt · MVC`
+
+- Capture temps réel sous Windows et Linux
+- Décodage TCP, UDP, ICMP, HTTP
+- Filtres, graphiques et export CSV/JSON
+
+</details>
+
+
+<details>
+<summary><h3>📡 Supervision d’infrastructure</h3></summary>
+
+`Zabbix · Linux`
+
+- Agents : CPU, mémoire, disque, réseau
+- Tableaux de bord et alertes e-mail
+
+</details>
+
+
+<details>
+<summary><h3>🕌 Tawkit — horaires de prière (équipe)</h3></summary>
+
+`Java 21 · Swing`
+
+- Calculs astronomiques hors ligne
+- Adhan et Iqama planifiables, contenu multilingue
+
+</details>
+
+
+<details>
+<summary><h3>🏝️ Sultan Morocco — tourisme</h3></summary>
+
+`Laravel · JavaScript · Tailwind CSS`
+
+- Découverte d’hôtels et de destinations au Maroc
+- API hôtelières en temps réel et authentification
+
+</details>
+
+
+<details>
+<summary><h3>🎓 Gestion des étudiants</h3></summary>
+
+`C · GTK3 · OpenSSL`
+
+- Interface graphique pour étudiants et notes
+- Données chiffrées en AES-256
+
+</details>
+
+
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:00BFA6,50:1E90FF,100:7C3AED&height=3" alt=""/>
+
+<a name="certifs"></a>
+## 🏆 Certifications & Formation
+
+
+- ☁️ **Oracle Cloud Infrastructure (OCI) Certified** — Foundations / Associate
+- 🎓 **ENSAH** — Cycle ingénieur en Génie Informatique : BDD avancées, Réseaux & Systèmes, Robotique, Machine & Deep Learning, Java avancé, Spring & Microservices, Cryptographie, Génie logiciel
+
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:00BFA6,50:1E90FF,100:7C3AED&height=3" alt=""/>
+
+<a name="stats"></a>
+## 📊 Activité GitHub
+
+
+<p align="center">
+<img height="170" src="https://github-stats-extended.vercel.app/api?username=karim1609&show_icons=true&theme=tokyonight&hide_border=true" alt="stats"/>
+<img height="170" src="https://github-stats-extended.vercel.app/api/top-langs/?username=karim1609&layout=compact&theme=tokyonight&hide_border=true" alt="languages"/>
+</p>
+<p align="center"><img src="https://streak-stats.demolab.com?user=karim1609&theme=tokyonight&hide_border=true" alt="streak"/></p>
+<p align="center"><img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=karim1609&theme=tokyo-night&hide_border=true&area=true" alt="graph"/></p>
+<p align="center"><img src="https://raw.githubusercontent.com/karim1609/karim1609/output/snake.svg" alt="snake"/></p>
+
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:00BFA6,50:1E90FF,100:7C3AED&height=3" alt=""/>
+
+<a name="contact"></a>
+## 📬 Contact
+
+
+<p align="center">📧 <a href="mailto:radikarim352@gmail.com">radikarim352@gmail.com</a> • 💼 <a href="https://www.linkedin.com/in/karim-erradi-49a474280">LinkedIn</a></p>
+<p align="center"><a href="#apropos">⬆️ Retour en haut</a></p>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00BFA6,50:1E90FF,100:7C3AED&height=130&section=footer&animation=twinkling" alt=""/>
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=00BFA6&center=true&vCenter=true&width=800&lines=Ing%C3%A9nieur+en+g%C3%A9nie+informatique+%7C+ENSAH;Web+Development+%7C+Cloud+Computing+%7C+Networks;Always+learning%2C+always+building" alt="Typing SVG" />
 </div>
 
